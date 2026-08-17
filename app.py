@@ -103,7 +103,7 @@ with st.form(key="prediction_form"):
             [1, 2],
             format_func=lambda x: {
                 1: "Uniform",
-                2: "Differential"
+                2: "Gradient"
             }[x],
             help="Thermal loading pattern"
         )
