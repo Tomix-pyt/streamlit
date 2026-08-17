@@ -22,8 +22,8 @@ model = load_model()
 # ============================================================
 # HEADER
 # ============================================================
-st.title("🏗️ Structural Response ANN")
-st.caption("Python inference version of the exported MATLAB ANN")
+st.title("🏛️ Structural Response ANN")
+st.caption("Interface for predicting structural responses using a trained artificial neural network.")
 
 # ============================================================
 # INPUTS
@@ -218,7 +218,7 @@ if submitted:
     <div class="results-section">
         <div class="results-title"> Prediction Results</div>
         <div class="results-subtitle">
-            Structural response predicted by the trained artificial neural network
+           Structural responses predicted by the trained ANN model based on the provided inputs.
         </div>
     </div>
     """, unsafe_allow_html=True)
